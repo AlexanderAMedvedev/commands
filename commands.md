@@ -28,6 +28,9 @@ pip uninstall -y <your-project>
 pip install uv
 uv sync --all-groups
 
+`to also install the dependencies from toml-file from [project.optional-dependencies] -> dev subsection`
+pip install -e ".[dev]"
+
 # CHANGE THE PARTICULAR GIT DEPENDENCY
 `change the tag in toml-file and command:`
 uv sync
