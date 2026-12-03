@@ -35,6 +35,9 @@ pip install -e ".[dev]"
 `change the tag in toml-file and command:`
 uv sync
 
+`replace the downloaded Git version of <some_package like cv_shared> in your virtual environment with a live link to your local <some_package like cv_shared> folder, without reinstalling or downgrading any other packages:`
+uv pip install --no-deps -e ../cv_shared
+
 `if the dependency does not have tag (update uv.lock and immediately apply the change to virtual environment):`
 uv sync --upgrade-package <package-name>
 
