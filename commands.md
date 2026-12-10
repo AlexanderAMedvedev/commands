@@ -43,3 +43,10 @@ uv sync --upgrade-package <package-name>
 
 # INSTALL NEW DEPENDENCY
 uv add <package-name>
+
+# Check the Python interpreter (VS Code)
+
+`Windows` Ctrl + Shift + P 
+`Mac`      Cmd + Shift + P
+`write:` Python: Select Interpreter
+choose the proper environment 
