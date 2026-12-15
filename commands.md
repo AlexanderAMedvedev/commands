@@ -44,9 +44,15 @@ uv sync --upgrade-package <package-name>
 # INSTALL NEW DEPENDENCY
 uv add <package-name>
 
-# Check the Python interpreter (VS Code)
-
+# CHECK PYTHON INTERPRETER (VS CODE)
 `Windows` Ctrl + Shift + P 
 `Mac`      Cmd + Shift + P
 `write:` Python: Select Interpreter
 choose the proper environment 
+
+# RUN PYTHON TESTS
+`just for one file`
+pytest some_file.py
+
+`more detailed output`
+pytest -v some_file.py
