@@ -44,6 +44,9 @@ uv sync --upgrade-package <package-name>
 # INSTALL NEW DEPENDENCY
 uv add <package-name>
 
+# UNINSTALL DEPENDENCY
+uv remove <package-name>
+
 # CHECK PYTHON INTERPRETER (VS CODE)
 `Windows` Ctrl + Shift + P 
 `Mac`      Cmd + Shift + P
